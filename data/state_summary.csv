@@ -1,0 +1,12 @@
+metric,value
+exists,1
+file_bytes,220000
+valid_header,1
+rollback_single_records,0
+rollback_range_records,20301
+rollback_ids_in_ranges,60384
+final_rolled_back_actions,60183
+player_records,310
+unique_state_players,27
+invalid_state_action_ids,0
+trailing_or_invalid_bytes,0

@@ -1,0 +1,8 @@
+build/
+analysis-output/
+ledger-irminsul/
+*.lfda
+*.lfds
+__pycache__/
+*.py[cod]
+.DS_Store
